@@ -1,6 +1,6 @@
 # Lyric — An Evolving Programming Language
 
-Lyric is a memory-safe systems programming language for humans and AI agents to write together. Its compiler is written in Lyric and generates C.
+Lyric is a memory-safe systems programming language for humans and AI agents to write together.
 
 **[Try Lyric](https://lyriclang.org/)** · [Explore the compiler](https://github.com/waywardgeek/lyric) · [Read the construction book](https://github.com/waywardgeek/lyric/blob/main/book/README.md)
 
